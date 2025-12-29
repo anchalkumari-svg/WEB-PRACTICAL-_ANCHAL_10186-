@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h3 id="title">Hello</h3>
+        <p class="text">original text</p>
+        <button onclick="update()">change</button>
+        <script>
+            function update(){
+                document.getElementById("title").innerHTML = "changed using getelementbyid()";
+                document.queryselector(".text").innerHTML = "changed using queryselector()";
+            }
+        </script>
+    </body>
+</html>
